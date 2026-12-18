@@ -1,135 +1,58 @@
-<h1 align="center">Rizky Herdiansyah</h1>
-
-<p align="center">
-  <strong>Full-stack Developer | Flutter • React • Node.js</strong>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=10B981&center=true&vCenter=true&width=400&lines=Mobile+Development;Web+Engineering;Backend+APIs" alt="Typing SVG" />
-</p>
-
 <div align="center">
 
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/rizkyher)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/rizky-herdiansyah-a237a4268/)
-  [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rizkyherdiansyah31@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=wave&height=260&color=0:0d1117,100:047857&text=Rizky%20Herdiansyah&fontColor=ffffff&fontSize=46&fontAlignY=30&desc=Full-stack%20developer%20%C2%B7%20Flutter%20%C2%B7%20React%20%C2%B7%20Node.js&descSize=20&descAlignY=46" width="100%" alt="Rizky Herdiansyah, full-stack developer: Flutter, React, Node.js" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=059669&center=true&vCenter=true&width=520&lines=Flutter+apps+for+iOS%2C+Android+and+web;SvelteKit+and+React+frontends;Node.js+and+Express+APIs;Real-time+features+over+WebSocket" alt="Flutter apps for iOS, Android and web. SvelteKit and React frontends. Node.js and Express APIs. Real-time features over WebSocket." />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-047857?style=for-the-badge)](https://www.linkedin.com/in/rizky-herdiansyah-a237a4268/)
+[![Email](https://img.shields.io/badge/Email-047857?style=for-the-badge)](mailto:rizkyherdiansyah31@gmail.com)
 
 </div>
 
----
+## About
 
-## 👨‍💻 About
+I build apps end to end: Flutter on mobile, SvelteKit or React on the web, and the Node.js API behind them. Since 2024, much of that work has gone into school and learning platforms.
 
-Full-stack developer with hands-on experience building production-grade applications across mobile, web, and backend. Specialized in creating scalable, user-centric digital products with modern tech stacks.
+## Stack
 
-- **Mobile:** Cross-platform development with Flutter & Dart
-- **Frontend:** React, Svelte, Next.js with Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs
-- **Infrastructure:** Firebase, Cloudflare, GitHub Actions
+| Area | Tools |
+|---|---|
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" height="40" alt="Flutter, Dart" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,vue,tailwind" height="40" alt="React, Next.js, Svelte, Vue, Tailwind CSS" /> |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,postgres,mysql" height="40" alt="Node.js, Express, Firebase, PostgreSQL, MySQL" /> |
+| **Ship & deploy** | <img src="https://skillicons.dev/icons?i=git,githubactions,cloudflare" height="40" alt="Git, GitHub Actions, Cloudflare" /> |
 
----
+## Work (2024 to now)
 
-## 🛠️ Tech Stack
+| Project | What I did |
+|---|---|
+| **Portal SI** | Flutter social app for iOS, Android and web, with real-time messaging over WebSocket and media sharing. Built sign-up with email verification and password reset, fixed bugs in search, follows and notification parsing, and deployed the web build to Firebase Hosting with SPA rewrites. |
+| **islamic-it-school** | Led the migration to SvelteKit and rebuilt the UI as responsive Tailwind components. |
+| **LMS Khwarizmi Academy** | Redesigned and rebuilt the LMS interface, integrated Cloudflare, and improved accessibility and visual hierarchy. |
+| **khwarizmi-si/veyon** | Wrote the license client for this desktop app, plus Windows installer support and the distribution pipeline. |
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white&style=flat-square)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square)
+### Side projects
 
-### Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=flat-square)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white&style=flat-square)
+- **uhexswimming**: management platform for a swimming club
+- **HD-Karya-Bandung**: portfolio site for a creative agency
+- **meMoney**: personal finance app
+- **LMS-Bahasa**: language learning platform
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black&style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white&style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
+[All repositories](https://github.com/rizkyher?tab=repositories)
 
-### DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=github-actions&logoColor=white&style=flat-square)
-![Firebase Hosting](https://img.shields.io/badge/Firebase%20Hosting-FFCA28?logo=firebase&logoColor=black&style=flat-square)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white&style=flat-square)
-
----
-
-## 💼 Experience Highlights (2024-Present)
-
-### **Portal SI** - Full-stack Flutter App
-- Architected multi-platform Flutter application (iOS, Android, Web) with real-time WebSocket integration
-- Implemented authentication system with email verification and forgot-password flows
-- Fixed critical bugs in search, follow system, and notification parsing
-- Deployed Firebase Hosting with SPA rewrite configuration
-
-### **islamic-it-school** - Web Platform
-- Led SvelteKit framework migration and modernization
-- Implemented responsive UI components with Tailwind CSS
-
-### **LMS Khwarizmi Academy** - Educational Platform
-- Designed and built UI redesign with Cloudflare integration
-- Enhanced accessibility and visual hierarchy
-
-### **khwarizmi-si/veyon** - Desktop Application
-- Developed license client feature implementation
-- Built Windows installer support and distribution pipeline
-
----
-
-## 📊 By The Numbers
-
-- **30+** Active repositories with diverse tech stacks
-- **1000+** Commits across team and personal projects
-- **Full-stack** Experience: mobile → web → backend → deployment
-- **4+** Framework proficiencies (Flutter, React, Svelte, Vue)
-
----
-
-## 🎯 Key Strengths
-
-✅ **Full-stack Development** - End-to-end product implementation from UI to API  
-✅ **Problem Solving** - Debugging complex issues, performance optimization  
-✅ **Code Quality** - Clean architecture, maintainable code, best practices  
-✅ **Real-time Systems** - WebSocket integration, message queues, live updates  
-✅ **Deployment** - CI/CD pipelines, cloud infrastructure, production readiness  
-
----
-
-## 📂 Notable Projects
-
-- **Portal SI** - Social platform with real-time messaging and media sharing
-- **uhexswimming** - Swimming club management platform
-- **HD-Karya-Bandung** - Creative agency portfolio & showcase
-- **meMoney** - Personal finance management app
-- **LMS-Bahasa** - Language learning platform
-
-[View all projects →](https://github.com/rizkyher?tab=repositories)
-
----
-
-## 📈 GitHub Stats
+## GitHub activity
 
 <div align="center">
 
-![GitHub Followers](https://img.shields.io/github/followers/rizkyher?label=Followers&style=for-the-badge&logo=github&color=181717)
-![GitHub Repos](https://img.shields.io/badge/Repositories-30+-blue?style=for-the-badge&logo=github)
+<img src="https://github-readme-stats.vercel.app/api?username=rizkyher&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10B981&icon_color=10B981&text_color=c9d1d9" height="170" alt="Rizky's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkyher&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=10B981&text_color=c9d1d9" height="170" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=rizkyher&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub contribution streak" />
 
 </div>
 
----
+## Contact
 
-<div align="center">
+Building something and need a hand? Email me at [rizkyherdiansyah31@gmail.com](mailto:rizkyherdiansyah31@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/rizky-herdiansyah-a237a4268/).
 
-### Let's build something great together
-
-[📧 Email](mailto:rizkyherdiansyah31@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/rizky-herdiansyah) • [🐙 GitHub](https://github.com/rizkyher)
-
-</div>
-
-<!--
-Full-stack developer portfolio
-Last updated: October 2026
--->
+<img src="https://capsule-render.vercel.app/api?type=wave&height=120&color=0:047857,100:0d1117&section=footer" width="100%" alt="" />
