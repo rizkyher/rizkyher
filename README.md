@@ -5,6 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0284c7&center=true&vCenter=true&width=520&lines=Web+apps+with+Svelte+and+SvelteKit;Flutter+apps+for+iOS%2C+Android+and+web;Laravel+and+Node.js+backends;Real-time+features+over+WebSocket" alt="Web apps with Svelte and SvelteKit. Flutter apps for iOS, Android and web. Laravel and Node.js backends. Real-time features over WebSocket." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0369a1?style=for-the-badge)](https://www.linkedin.com/in/rizky-herdiansyah-a237a4268/)
+[![Instagram](https://img.shields.io/badge/Instagram-0369a1?style=for-the-badge)](https://www.instagram.com/r_herdians/)
+[![X](https://img.shields.io/badge/X-0369a1?style=for-the-badge)](https://x.com/r_herdians)
 [![Email](https://img.shields.io/badge/Email-0369a1?style=for-the-badge)](mailto:rizkyherdiansyah31@gmail.com)
 
 </div>
